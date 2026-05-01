@@ -1,0 +1,10 @@
+#loginForm {
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+/* Glow effect */
+#loginForm.glow {
+    box-shadow: 0 0 15px #00f2ff, 0 0 30px #00f2ff;
+}
